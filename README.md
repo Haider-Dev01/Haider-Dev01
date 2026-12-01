@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Hayder 👋
 
-<!--
-**Haider-Dev01/Haider-Dev01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering student at **ENIT** (Tunis El Manar University), focused on full-stack development and AI/data applications. Currently looking for an **internship in 2027** in Europe.
 
-Here are some ideas to get you started:
+- 🔭 Currently working on **OpsAtlas** and LLM-guided knowledge graph generation (onto-llm-lab)
+- 🌱 Learning backend system design & DevOps (Docker, Kubernetes, CI/CD)
+- 💬 Ask me about Python, AI/ML, full-stack web, or SOA/microservices
+- 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/hayder-ghribi-251b6a339/) · [Portfolio](https://hayder-ghribi-portfolio.vercel.app) · [Email](hayder.ghribi@etudiant-enit.utm.tn
+)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+![Skills](https://skillicons.dev/icons?i=python,java,js,react,nodejs,postgres,docker,kubernetes,git,figma,tensorflow,cpp)
+
+
+### 📊 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=Haider-Dev01&show_icons=true&theme=default&hide=prs)
