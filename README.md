@@ -13,6 +13,4 @@ Computer Engineering student at **ENIT** (Tunis El Manar University), focused on
 ![Skills](https://skillicons.dev/icons?i=python,java,js,react,nodejs,postgres,docker,git,tensorflow,cpp)
 
 
-### 📊 GitHub Stats
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Haider-Dev01&show_icons=true&theme=default&hide=prs)
